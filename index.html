@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura Villas - Luxury Escapes</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="js/tailwind-config.js"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Icons Setup -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+<body class="antialiased overflow-x-hidden selection:bg-brand-gold selection:text-white">
+
+    <!-- Navbar -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 bg-transparent py-4 text-white">
+        <div class="max-w-7xl mx-auto px-6 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-2 group">
+                <i class="ri-vip-diamond-line text-2xl text-brand-gold group-hover:rotate-12 transition-transform"></i>
+                <span class="text-2xl font-heading font-semibold tracking-wide">AURA</span>
+            </a>
+            
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex items-center gap-8">
+                <a href="index.html" class="hover:text-brand-gold transition-colors">Home</a>
+                <a href="listing.html" class="hover:text-brand-gold transition-colors">Villas</a>
+                <a href="about.html" class="hover:text-brand-gold transition-colors">About</a>
+                <a href="contact.html" class="hover:text-brand-gold transition-colors">Contact</a>
+                <a href="dashboard.html" class="hover:text-brand-gold transition-colors"><i class="ri-user-line text-xl"></i></a>
+            </div>
+
+            <!-- Mobile Menu Btn -->
+            <button id="mobile-menu-btn" class="md:hidden text-2xl text-brand-gold">
+                <i class="ri-menu-line"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu (Hidden) -->
+        <div id="mobile-menu" class="hidden absolute top-full left-0 w-full glass glass-card shadow-lg p-6 flex flex-col gap-4 text-center">
+            <a href="index.html" class="hover:text-brand-gold">Home</a>
+            <a href="listing.html" class="hover:text-brand-gold">Villas</a>
+            <a href="about.html" class="hover:text-brand-gold">About</a>
+            <a href="contact.html" class="hover:text-brand-gold">Contact</a>
+            <a href="dashboard.html" class="hover:text-brand-gold">Dashboard</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative h-screen flex items-center justify-center">
+        <!-- Background Image -->
+        <div class="absolute inset-0 z-0">
+            <img src="images/pexels/hero.jpg" alt="Luxury Villa Infinity Pool" class="w-full h-full object-cover">
+            <!-- Overlay -->
+            <div class="absolute inset-0 bg-brand-dark/40 bg-gradient-to-b from-brand-dark/60 via-transparent to-brand-dark"></div>
+        </div>
+
+        <div class="relative z-10 text-center px-4 max-w-4xl mx-auto w-full mt-20">
+            <p class="text-brand-gold font-medium tracking-[0.2em] mb-4 uppercase text-sm animate-fade-in">Exquisite Retreats</p>
+            <h1 class="text-5xl md:text-7xl font-heading font-bold mb-6 leading-tight animate-fade-in text-white drop-shadow-lg">Find Your Perfect <br><span class="text-gradient-gold pb-2">Luxury Escape</span></h1>
+            <p class="text-lg md:text-xl text-gray-200 mb-10 max-w-2xl mx-auto font-light animate-fade-in drop-shadow-md">Discover unparalleled elegance and privacy at our curated selection of 5-star villas across Sri Lanka.</p>
+
+            <!-- Smart Search Bar -->
+            <div class="glass-card rounded-2xl p-4 md:p-6 mx-auto animate-slide-up bg-white/10 max-w-4xl border border-white/20">
+                <form action="listing.html" class="flex flex-col md:flex-row gap-4 items-center justify-between">
+                    <div class="flex-1 w-full text-left bg-brand-dark/50 rounded-xl px-4 py-3 border border-white/10 hover:border-brand-gold/50 transition-colors">
+                        <label class="block text-xs text-brand-gold uppercase tracking-wider mb-1">Destination</label>
+                        <input type="text" placeholder="Where to?" class="w-full bg-transparent text-white placeholder-gray-400 outline-none focus:ring-0 text-sm">
+                    </div>
+                    
+                    <div class="flex-1 w-full text-left bg-brand-dark/50 rounded-xl px-4 py-3 border border-white/10 hover:border-brand-gold/50 transition-colors">
+                        <label class="block text-xs text-brand-gold uppercase tracking-wider mb-1">Check in - Check out</label>
+                        <input type="text" placeholder="Add dates" class="w-full bg-transparent text-white placeholder-gray-400 outline-none focus:ring-0 text-sm">
+                    </div>
+
+                    <div class="flex-1 w-full text-left bg-brand-dark/50 rounded-xl px-4 py-3 border border-white/10 hover:border-brand-gold/50 transition-colors">
+                        <label class="block text-xs text-brand-gold uppercase tracking-wider mb-1">Guests</label>
+                        <input type="text" placeholder="Add guests" class="w-full bg-transparent text-white placeholder-gray-400 outline-none focus:ring-0 text-sm">
+                    </div>
+
+                    <button type="submit" class="w-full md:w-auto bg-brand-gold hover:bg-brand-goldHover text-brand-dark font-semibold px-8 py-4 rounded-xl transition-all shadow-[0_0_20px_rgba(255,181,71,0.4)] hover:shadow-[0_0_30px_rgba(255,181,71,0.6)]">
+                        <i class="ri-search-line mr-2"></i> Search
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="py-16 md:py-24 max-w-7xl mx-auto px-6">
+        <div class="flex items-center justify-between mb-12 flex-col md:flex-row gap-4">
+            <div>
+                <h2 class="text-3xl md:text-4xl font-heading font-semibold">Explore Categories</h2>
+                <div class="h-1 w-20 bg-brand-gold mt-4"></div>
+            </div>
+            <a href="listing.html" class="text-brand-gold hover:text-white transition-colors flex items-center gap-2">View all <i class="ri-arrow-right-line"></i></a>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+            <!-- Category 1 -->
+            <div class="group relative rounded-2xl overflow-hidden cursor-pointer aspect-square">
+                <img src="images/pexels/beach.jpg" alt="Beachfront" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                <div class="absolute inset-0 bg-gradient-to-t from-brand-dark via-brand-dark/20 to-transparent"></div>
+                <div class="absolute bottom-6 left-6">
+                    <h3 class="text-xl font-heading font-medium">Beachfront</h3>
+                    <p class="text-sm text-brand-gold">145 Villas</p>
+                </div>
+            </div>
+            <!-- Category 2 -->
+            <div class="group relative rounded-2xl overflow-hidden cursor-pointer aspect-square">
+                <img src="images/pexels/pool.jpg" alt="Private Pool" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                <div class="absolute inset-0 bg-gradient-to-t from-brand-dark via-brand-dark/20 to-transparent"></div>
+                <div class="absolute bottom-6 left-6">
+                    <h3 class="text-xl font-heading font-medium">Private Pool</h3>
+                    <p class="text-sm text-brand-gold">230 Villas</p>
+                </div>
+            </div>
+            <!-- Category 3 -->
+            <div class="group relative rounded-2xl overflow-hidden cursor-pointer aspect-square">
+                <img src="images/pexels/jungle.jpg" alt="Jungle Retreat" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                <div class="absolute inset-0 bg-gradient-to-t from-brand-dark via-brand-dark/20 to-transparent"></div>
+                <div class="absolute bottom-6 left-6">
+                    <h3 class="text-xl font-heading font-medium">Jungle Retreat</h3>
+                    <p class="text-sm text-brand-gold">85 Villas</p>
+                </div>
+            </div>
+            <!-- Category 4 -->
+            <div class="group relative rounded-2xl overflow-hidden cursor-pointer aspect-square">
+                <img src="images/pexels/modern.jpg" alt="Modern Luxury" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                <div class="absolute inset-0 bg-gradient-to-t from-brand-dark via-brand-dark/20 to-transparent"></div>
+                <div class="absolute bottom-6 left-6">
+                    <h3 class="text-xl font-heading font-medium">Modern Luxury</h3>
+                    <p class="text-sm text-brand-gold">310 Villas</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Villas Section -->
+    <section class="py-16 md:py-24 bg-brand-dark">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <p class="text-brand-gold font-medium uppercase tracking-widest text-sm mb-3">Our Selection</p>
+                <h2 class="text-4xl md:text-5xl font-heading font-semibold">Featured Villas</h2>
+                <div class="h-1 w-20 bg-brand-gold mx-auto mt-6"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Villa Card 1 -->
+                <div class="glass-card rounded-2xl overflow-hidden group reveal opacity-0">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="images/user_sl_4.png" alt="Villa" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                        <div class="absolute top-4 right-4 bg-black/50 backdrop-blur-md px-3 py-1 rounded-full text-sm font-semibold flex items-center gap-1">
+                            <i class="ri-star-fill text-brand-gold"></i> 4.9
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-heading font-semibold text-white group-hover:text-brand-gold transition-colors">Galle Heritage Villa</h3>
+                            <p class="text-lg font-bold text-white">$1,500<span class="text-sm text-gray-400 font-normal">/night</span></p>
+                        </div>
+                        <p class="text-gray-400 text-sm mb-4"><i class="ri-map-pin-line text-brand-gold"></i> Galle Fort, Sri Lanka</p>
+                        
+                        <div class="flex items-center gap-4 text-sm text-gray-300 border-t border-white/10 pt-4">
+                            <span class="flex items-center gap-1"><i class="ri-user-line text-brand-gold"></i> 6 Guests</span>
+                            <span class="flex items-center gap-1"><i class="ri-layout-masonry-line text-brand-gold"></i> 3 Beds</span>
+                            <span class="flex items-center gap-1"><i class="ri-drop-line text-brand-gold"></i> Private Pool</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Villa Card 2 -->
+                <div class="glass-card rounded-2xl overflow-hidden group reveal opacity-0" style="transition-delay: 100ms;">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="images/user_sl_1.png" alt="Villa" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                        <div class="absolute top-4 right-4 bg-black/50 backdrop-blur-md px-3 py-1 rounded-full text-sm font-semibold flex items-center gap-1">
+                            <i class="ri-star-fill text-brand-gold"></i> 5.0
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-heading font-semibold text-white group-hover:text-brand-gold transition-colors">Mirissa Oceanfront Retreat</h3>
+                            <p class="text-lg font-bold text-white">$2,200<span class="text-sm text-gray-400 font-normal">/night</span></p>
+                        </div>
+                        <p class="text-gray-400 text-sm mb-4"><i class="ri-map-pin-line text-brand-gold"></i> Mirissa, Sri Lanka</p>
+                        
+                        <div class="flex items-center gap-4 text-sm text-gray-300 border-t border-white/10 pt-4">
+                            <span class="flex items-center gap-1"><i class="ri-user-line text-brand-gold"></i> 8 Guests</span>
+                            <span class="flex items-center gap-1"><i class="ri-layout-masonry-line text-brand-gold"></i> 4 Beds</span>
+                            <span class="flex items-center gap-1"><i class="ri-drop-line text-brand-gold"></i> Ocean View</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Villa Card 3 -->
+                <div class="glass-card rounded-2xl overflow-hidden group reveal opacity-0" style="transition-delay: 200ms;">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="images/user_sl_1.png" alt="Villa" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                        <div class="absolute top-4 right-4 bg-black/50 backdrop-blur-md px-3 py-1 rounded-full text-sm font-semibold flex items-center gap-1">
+                            <i class="ri-star-fill text-brand-gold"></i> 4.8
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-heading font-semibold text-white group-hover:text-brand-gold transition-colors">Tangalle Eco Pavilion</h3>
+                            <p class="text-lg font-bold text-white">$3,100<span class="text-sm text-gray-400 font-normal">/night</span></p>
+                        </div>
+                        <p class="text-gray-400 text-sm mb-4"><i class="ri-map-pin-line text-brand-gold"></i> Tangalle, Sri Lanka</p>
+                        
+                        <div class="flex items-center gap-4 text-sm text-gray-300 border-t border-white/10 pt-4">
+                            <span class="flex items-center gap-1"><i class="ri-user-line text-brand-gold"></i> 10 Guests</span>
+                            <span class="flex items-center gap-1"><i class="ri-layout-masonry-line text-brand-gold"></i> 5 Beds</span>
+                            <span class="flex items-center gap-1"><i class="ri-cup-line text-brand-gold"></i> Chef Inc.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="listing.html" class="inline-block border border-brand-gold text-brand-gold hover:bg-brand-gold hover:text-brand-dark px-8 py-3 rounded-full font-semibold transition-colors">View All Directory</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-16 md:py-24 max-w-7xl mx-auto px-6 relative">
+        <div class="absolute right-0 top-20 w-64 h-64 bg-brand-gold/10 rounded-full blur-3xl -z-10"></div>
+        <div class="text-center mb-16">
+            <h2 class="text-4xl md:text-5xl font-heading font-semibold">What Our Guests Say</h2>
+            <div class="h-1 w-20 bg-brand-gold mx-auto mt-6"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="glass glass-card p-8 rounded-2xl reveal opacity-0 relative">
+                <i class="ri-double-quotes-l text-4xl text-brand-gold/30 absolute top-4 left-6"></i>
+                <div class="flex gap-1 text-brand-gold mb-6 mt-4">
+                    <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i>
+                </div>
+                <p class="text-gray-300 mb-6 italic">"The most incredible vacation experience we've ever had. Ensure absolute privacy and unparalleled luxury."</p>
+                <div class="flex items-center gap-4 border-t border-white/10 pt-4">
+                    <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="User" class="w-12 h-12 rounded-full">
+                    <div>
+                        <h4 class="font-semibold">Sarah Jenkins</h4>
+                        <p class="text-xs text-gray-400">Stayed at Mirissa Oceanfront Retreat</p>
+                    </div>
+                </div>
+            </div>
+            <div class="glass glass-card p-8 rounded-2xl reveal opacity-0 relative" style="transition-delay: 150ms;">
+                <i class="ri-double-quotes-l text-4xl text-brand-gold/30 absolute top-4 left-6"></i>
+                <div class="flex gap-1 text-brand-gold mb-6 mt-4">
+                    <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i>
+                </div>
+                <p class="text-gray-300 mb-6 italic">"Aura Villas went above and beyond. The private chef and concierge service made our stay unforgettable."</p>
+                <div class="flex items-center gap-4 border-t border-white/10 pt-4">
+                    <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="User" class="w-12 h-12 rounded-full">
+                    <div>
+                        <h4 class="font-semibold">Michael Chen</h4>
+                        <p class="text-xs text-gray-400">Stayed at Tangalle Eco Pavilion</p>
+                    </div>
+                </div>
+            </div>
+            <div class="glass glass-card p-8 rounded-2xl reveal opacity-0 relative" style="transition-delay: 300ms;">
+                <i class="ri-double-quotes-l text-4xl text-brand-gold/30 absolute top-4 left-6"></i>
+                <div class="flex gap-1 text-brand-gold mb-6 mt-4">
+                    <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-half-fill"></i>
+                </div>
+                <p class="text-gray-300 mb-6 italic">"Stunning properties and seamless booking. I highly recommend Aura for your next luxury getaway."</p>
+                <div class="flex items-center gap-4 border-t border-white/10 pt-4">
+                    <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="User" class="w-12 h-12 rounded-full">
+                    <div>
+                        <h4 class="font-semibold">Elena Rossi</h4>
+                        <p class="text-xs text-gray-400">Stayed at Galle Heritage Villa</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 relative overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="images/pexels/romantic.jpg" class="w-full h-full object-cover opacity-30" alt="CTA BG">
+            <div class="absolute inset-0 bg-brand-dark/80"></div>
+        </div>
+        <div class="relative z-10 max-w-4xl mx-auto text-center px-6">
+            <h2 class="text-4xl md:text-6xl font-heading font-bold mb-6 text-white drop-shadow-lg">Ready for the Ultimate Escape?</h2>
+            <p class="text-xl text-gray-300 mb-10 font-light">Join our exclusive members club and unlock unlisted properties and special rates.</p>
+            <a href="listing.html" class="inline-block bg-brand-gold hover:bg-brand-goldHover text-brand-dark font-bold px-10 py-4 rounded-full transition-all shadow-[0_0_20px_rgba(255,181,71,0.5)] hover:shadow-[0_0_35px_rgba(255,181,71,0.8)] focus:scale-95 text-lg">
+                Book Your Villa
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#051323] py-16 border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-12">
+            <div>
+                <a href="index.html" class="flex items-center gap-2 mb-6">
+                    <i class="ri-vip-diamond-line text-2xl text-brand-gold"></i>
+                    <span class="text-2xl font-heading font-semibold tracking-wide text-white">AURA</span>
+                </a>
+                <p class="text-gray-400 text-sm mb-6 leading-relaxed">Curating the world's most exquisite super-prime villas for the discerning traveler.</p>
+                <div class="flex gap-4">
+                    <a href="#" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-white hover:bg-brand-gold hover:text-brand-dark transition-colors"><i class="ri-instagram-line"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-white hover:bg-brand-gold hover:text-brand-dark transition-colors"><i class="ri-twitter-x-line"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-white hover:bg-brand-gold hover:text-brand-dark transition-colors"><i class="ri-linkedin-fill"></i></a>
+                </div>
+            </div>
+            
+            <div>
+                <h4 class="text-white font-semibold mb-6 uppercase tracking-wider text-sm">Explore</h4>
+                <ul class="space-y-4 text-sm text-gray-400">
+                    <li><a href="index.html" class="hover:text-brand-gold transition-colors">Our Collection</a></li>
+                    <li><a href="listing.html" class="hover:text-brand-gold transition-colors">Destinations</a></li>
+                    <li><a href="#" class="hover:text-brand-gold transition-colors">Experiences</a></li>
+                    <li><a href="about.html" class="hover:text-brand-gold transition-colors">About Us</a></li>
+                </ul>
+            </div>
+            
+            <div>
+                <h4 class="text-white font-semibold mb-6 uppercase tracking-wider text-sm">Support</h4>
+                <ul class="space-y-4 text-sm text-gray-400">
+                    <li><a href="contact.html" class="hover:text-brand-gold transition-colors">Contact Us</a></li>
+                    <li><a href="#" class="hover:text-brand-gold transition-colors">FAQ</a></li>
+                    <li><a href="#" class="hover:text-brand-gold transition-colors">Privacy Policy</a></li>
+                    <li><a href="#" class="hover:text-brand-gold transition-colors">Terms of Service</a></li>
+                </ul>
+            </div>
+            
+            <div>
+                <h4 class="text-white font-semibold mb-6 uppercase tracking-wider text-sm">Newsletter</h4>
+                <p class="text-gray-400 text-sm mb-4">Subscribe to our newsletter for exclusive offers and new listings.</p>
+                <form class="flex border border-white/20 rounded-lg overflow-hidden">
+                    <input type="email" placeholder="Your email" class="w-full bg-transparent px-4 py-2 text-sm text-white outline-none focus:bg-white/5">
+                    <button type="submit" class="bg-brand-gold text-brand-dark px-4 py-2 font-medium hover:bg-brand-goldHover transition-colors"><i class="ri-send-plane-fill"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-6 mt-16 pt-8 border-t border-white/5 text-center text-gray-500 text-sm">
+            <p>&copy; 2026 Aura Villas. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Floating AI Chat Button -->
+    <button id="ai-chat-btn" class="fixed bottom-6 right-6 w-14 h-14 bg-brand-gold rounded-full flex items-center justify-center text-brand-dark text-2xl shadow-[0_0_20px_rgba(255,181,71,0.4)] hover:scale-110 transition-transform z-50">
+        <i class="ri-robot-2-line"></i>
+    </button>
+
+    <!-- AI Chat Box (Hidden by default) -->
+    <div id="ai-chat-box" class="hidden fixed bottom-24 right-6 w-80 glass glass-card rounded-2xl overflow-hidden z-50 shadow-2xl flex flex-col border border-brand-gold/30">
+        <div class="bg-brand-dark/90 p-4 border-b border-white/10 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <i class="ri-robot-2-fill text-brand-gold text-xl"></i>
+                <span class="font-semibold text-white">Aura Concierge AI</span>
+            </div>
+            <button id="chat-close" class="text-gray-400 hover:text-white"><i class="ri-close-line text-xl"></i></button>
+        </div>
+        <div id="chat-messages" class="p-4 h-64 overflow-y-auto flex flex-col gap-3 text-sm flex-grow bg-black/20">
+            <div class="bg-brand-gold/20 text-white p-3 rounded-lg rounded-tl-none self-start max-w-[85%] border border-brand-gold/30">
+                Welcome to Aura Villas! I'm your digital concierge. How may I assist you with your luxury escape today?
+            </div>
+        </div>
+        <div class="p-3 border-t border-white/10 bg-brand-dark/80 relative">
+            <input id="chat-input" type="text" placeholder="Type your request..." class="w-full bg-white/5 border border-white/10 rounded-full px-4 py-2 pr-10 text-sm text-white outline-none focus:border-brand-gold/50">
+            <button id="chat-send" class="absolute right-5 top-1/2 -translate-y-1/2 text-brand-gold hover:text-brand-goldHover"><i class="ri-send-plane-fill"></i></button>
+        </div>
+    </div>
+
+    <!-- Script for main interactions -->
+    <script src="js/main.js"></script>
+</body>
+</html>

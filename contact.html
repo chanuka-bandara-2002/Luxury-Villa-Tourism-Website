@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Aura Villas</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="js/tailwind-config.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+<body class="antialiased overflow-x-hidden selection:bg-brand-gold selection:text-white bg-brand-dark pt-24 flex flex-col min-h-screen">
+
+    <!-- Navbar -->
+    <nav id="navbar" class="fixed top-0 w-full z-50 glass py-4 text-white">
+        <div class="max-w-7xl mx-auto px-6 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-2 group">
+                <i class="ri-vip-diamond-line text-2xl text-brand-gold"></i>
+                <span class="text-2xl font-heading font-semibold tracking-wide">AURA</span>
+            </a>
+            <div class="hidden md:flex items-center gap-8">
+                <a href="index.html" class="hover:text-brand-gold transition-colors">Home</a>
+                <a href="listing.html" class="hover:text-brand-gold transition-colors">Villas</a>
+                <a href="about.html" class="hover:text-brand-gold transition-colors">About</a>
+                <a href="contact.html" class="text-brand-gold font-medium">Contact</a>
+                <a href="dashboard.html" class="hover:text-brand-gold transition-colors"><i class="ri-user-line text-xl"></i></a>
+            </div>
+            <button id="mobile-menu-btn" class="md:hidden text-2xl text-brand-gold">
+                <i class="ri-menu-line"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Content -->
+    <main class="flex-grow max-w-7xl mx-auto px-6 w-full py-12">
+        <div class="text-center mb-16 reveal">
+            <h1 class="text-4xl md:text-5xl font-heading font-bold mb-4">Get in Touch</h1>
+            <p class="text-gray-400">Our concierge team is available 24/7 to assist you.</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-12">
+            <!-- Form -->
+            <div class="glass-card p-8 rounded-2xl reveal">
+                <h3 class="text-2xl font-heading font-semibold mb-6">Send a Message</h3>
+                <form class="space-y-4">
+                    <div class="grid grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs uppercase text-gray-400 font-bold mb-2">First Name</label>
+                            <input type="text" class="w-full bg-black/20 border border-white/10 rounded-xl px-4 py-3 outline-none focus:border-brand-gold text-white">
+                        </div>
+                        <div>
+                            <label class="block text-xs uppercase text-gray-400 font-bold mb-2">Last Name</label>
+                            <input type="text" class="w-full bg-black/20 border border-white/10 rounded-xl px-4 py-3 outline-none focus:border-brand-gold text-white">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-xs uppercase text-gray-400 font-bold mb-2">Email</label>
+                        <input type="email" class="w-full bg-black/20 border border-white/10 rounded-xl px-4 py-3 outline-none focus:border-brand-gold text-white">
+                    </div>
+                    <div>
+                        <label class="block text-xs uppercase text-gray-400 font-bold mb-2">Message</label>
+                        <textarea rows="5" class="w-full bg-black/20 border border-white/10 rounded-xl px-4 py-3 outline-none focus:border-brand-gold text-white"></textarea>
+                    </div>
+                    <button type="button" class="w-full bg-brand-gold text-brand-dark py-3 rounded-xl font-bold hover:bg-brand-goldHover transition-colors mt-4">Send Inquiry</button>
+                </form>
+            </div>
+
+            <!-- Info -->
+            <div class="reveal" style="transition-delay: 150ms;">
+                <div class="glass p-8 rounded-2xl border border-white/5 mb-8">
+                    <div class="flex items-start gap-4 mb-6">
+                        <div class="w-12 h-12 rounded-full bg-brand-gold/10 flex items-center justify-center text-brand-gold flex-shrink-0 text-xl"><i class="ri-phone-line"></i></div>
+                        <div>
+                            <h4 class="font-semibold text-lg mb-1">Call Us</h4>
+                            <p class="text-gray-400 mb-1">Global Concierge (24/7)</p>
+                            <a href="tel:+18005550199" class="text-brand-gold hover:underline text-xl">+1 (800) 555-0199</a>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4 mb-6">
+                        <div class="w-12 h-12 rounded-full bg-brand-gold/10 flex items-center justify-center text-brand-gold flex-shrink-0 text-xl"><i class="ri-mail-line"></i></div>
+                        <div>
+                            <h4 class="font-semibold text-lg mb-1">Email Us</h4>
+                            <p class="text-gray-400 mb-1">Reservations & inquiries</p>
+                            <a href="mailto:concierge@auravillas.com" class="text-brand-gold hover:underline">concierge@auravillas.com</a>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <div class="w-12 h-12 rounded-full bg-brand-gold/10 flex items-center justify-center text-brand-gold flex-shrink-0 text-xl"><i class="ri-map-pin-line"></i></div>
+                        <div>
+                            <h4 class="font-semibold text-lg mb-1">Global Headquarters</h4>
+                            <p class="text-gray-400">123 Luxury Avenue, Suite 500<br>New York, NY 10022<br>United States</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-[#051323] py-10 border-t border-white/5 mt-auto">
+        <div class="text-center text-gray-500 text-sm">
+            <p>&copy; 2026 Aura Villas. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

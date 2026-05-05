@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mirissa Oceanfront Retreat - Aura Villas</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="js/tailwind-config.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+<body class="antialiased overflow-x-hidden selection:bg-brand-gold selection:text-white bg-brand-dark">
+
+    <nav id="navbar" class="fixed top-0 w-full z-50 transition-all duration-300 glass py-4 text-white">
+        <div class="max-w-7xl mx-auto px-6 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-2 group">
+                <i class="ri-vip-diamond-line text-2xl text-brand-gold group-hover:rotate-12 transition-transform"></i>
+                <span class="text-2xl font-heading font-semibold tracking-wide">AURA</span>
+            </a>
+            
+            <div class="hidden md:flex items-center gap-8">
+                <a href="index.html" class="hover:text-brand-gold transition-colors">Home</a>
+                <a href="listing.html" class="text-brand-gold font-medium">Villas</a>
+                <a href="about.html" class="hover:text-brand-gold transition-colors">About</a>
+                <a href="contact.html" class="hover:text-brand-gold transition-colors">Contact</a>
+                <a href="dashboard.html" class="hover:text-brand-gold transition-colors"><i class="ri-user-line text-xl"></i></a>
+            </div>
+
+            <button id="mobile-menu-btn" class="md:hidden text-2xl text-brand-gold">
+                <i class="ri-menu-line"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Image Gallery Section -->
+    <section class="pt-24 pb-8 max-w-7xl mx-auto px-6 reveal">
+        <div class="flex justify-between items-start mb-6">
+            <div>
+                <h1 class="text-4xl md:text-5xl font-heading font-bold mb-2">Mirissa Oceanfront Retreat</h1>
+                <p class="text-gray-400 flex items-center gap-2"><i class="ri-map-pin-line text-brand-gold"></i> Jimbaran Bay, Mirissa, Sri Lanka</p>
+            </div>
+            <div class="flex gap-4">
+                <button class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center hover:bg-brand-gold hover:border-brand-gold hover:text-brand-dark transition-colors"><i class="ri-share-line"></i></button>
+                <button class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center text-brand-gold hover:bg-brand-gold hover:border-brand-gold hover:text-brand-dark transition-colors"><i class="ri-heart-fill"></i></button>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-4 grid-rows-2 gap-4 h-[60vh] rounded-2xl overflow-hidden">
+            <div class="md:col-span-2 md:row-span-2 relative group overflow-hidden cursor-pointer">
+                <img id="main-gallery-image" src="images/pexels/hero.jpg" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Main View">
+            </div>
+            <div class="relative group overflow-hidden cursor-pointer hidden md:block gallery-item">
+                <img src="images/pexels/bed.jpg" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Bedroom">
+            </div>
+            <div class="relative group overflow-hidden cursor-pointer hidden md:block gallery-item">
+                <img src="images/pexels/pool.jpg" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Pool">
+            </div>
+            <div class="relative group overflow-hidden cursor-pointer hidden md:block gallery-item">
+                <img src="images/pexels/bath.jpg" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Bathroom">
+            </div>
+            <div class="relative group overflow-hidden cursor-pointer hidden md:block gallery-item">
+                <img src="images/pexels/beach.jpg" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="View">
+                <div class="absolute inset-0 bg-black/40 flex items-center justify-center">
+                    <span class="text-white font-medium flex items-center gap-2"><i class="ri-image-2-line"></i> View All 24 Photos</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Details Content -->
+    <section class="max-w-7xl mx-auto px-6 pb-24 flex flex-col lg:flex-row gap-12 relative">
+        <!-- Left Side: Information -->
+        <div class="w-full lg:w-2/3">
+            <div class="flex items-center gap-6 mb-8 pb-8 border-b border-white/10 reveal">
+                <span class="flex items-center gap-2"><i class="ri-user-line text-brand-gold text-xl"></i> 8 Guests</span>
+                <span class="flex items-center gap-2"><i class="ri-layout-masonry-line text-brand-gold text-xl"></i> 4 Bedrooms</span>
+                <span class="flex items-center gap-2"><i class="ri-hotel-bed-line text-brand-gold text-xl"></i> 4 Beds</span>
+                <span class="flex items-center gap-2"><i class="ri-showers-line text-brand-gold text-xl"></i> 4.5 Baths</span>
+            </div>
+
+            <div class="mb-10 reveal">
+                <h3 class="text-2xl font-heading font-semibold mb-4">About this property</h3>
+                <p class="text-gray-300 leading-relaxed mb-4">
+                    Perched on the dramatic cliffs of Jimbaran Bay, Mirissa Oceanfront Retreat offers an unparalleled blend of modern luxury and traditional Balinese aesthetics. This 4-bedroom sanctuary features a sweeping infinity pool that seemingly drops off into the Indian Ocean.
+                </p>
+                <p class="text-gray-300 leading-relaxed">
+                    Enjoy the services of a dedicated private chef, 24/7 butler, and daily housekeeping. The open-plan living areas allow the ocean breeze to flow through entirely, bringing the outside in.
+                </p>
+            </div>
+
+            <!-- Amenities -->
+            <div class="mb-10 reveal">
+                <h3 class="text-2xl font-heading font-semibold mb-6">Premium Amenities</h3>
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-y-4 gap-x-2 text-sm text-gray-300">
+                    <div class="flex items-center gap-3"><i class="ri-drop-line text-brand-gold text-lg"></i> Infinity Pool</div>
+                    <div class="flex items-center gap-3"><i class="ri-wifi-line text-brand-gold text-lg"></i> High-Speed WiFi</div>
+                    <div class="flex items-center gap-3"><i class="ri-restaurant-line text-brand-gold text-lg"></i> Private Chef</div>
+                    <div class="flex items-center gap-3"><i class="ri-steering-line text-brand-gold text-lg"></i> Chauffeur</div>
+                    <div class="flex items-center gap-3"><i class="ri-sun-line text-brand-gold text-lg"></i> Ocean View</div>
+                    <div class="flex items-center gap-3"><i class="ri-cup-line text-brand-gold text-lg"></i> Daily Breakfast</div>
+                    <div class="flex items-center gap-3"><i class="ri-leaf-line text-brand-gold text-lg"></i> Spa Room</div>
+                    <div class="flex items-center gap-3"><i class="ri-shield-check-line text-brand-gold text-lg"></i> 24/7 Security</div>
+                    <button class="text-brand-gold hover:underline text-left mt-2">Show all 32 amenities</button>
+                </div>
+            </div>
+
+            <!-- Calendar availability placeholder -->
+            <div class="mb-10 p-6 glass-card rounded-2xl reveal">
+                <h3 class="text-xl font-heading font-semibold mb-4">Availability</h3>
+                <p class="text-gray-400 text-sm mb-6">Minimum stay: 3 nights</p>
+                <div class="grid grid-cols-7 gap-2 text-center text-sm">
+                    <div class="text-brand-gold font-medium mb-2">Su</div><div class="text-brand-gold font-medium mb-2">Mo</div><div class="text-brand-gold font-medium mb-2">Tu</div><div class="text-brand-gold font-medium mb-2">We</div><div class="text-brand-gold font-medium mb-2">Th</div><div class="text-brand-gold font-medium mb-2">Fr</div><div class="text-brand-gold font-medium mb-2">Sa</div>
+                    
+                    <div class="p-2 text-gray-600">1</div><div class="p-2 text-gray-600">2</div><div class="p-2 text-gray-600">3</div><div class="p-2 text-white">4</div><div class="p-2 text-white">5</div><div class="p-2 text-white">6</div><div class="p-2 text-white line-through text-gray-500">7</div>
+                    <div class="p-2 text-white line-through text-gray-500">8</div><div class="p-2 text-white">9</div><div class="p-2 text-white">10</div><div class="p-2 text-brand-dark bg-brand-gold rounded-full">11</div><div class="p-2 text-brand-dark bg-brand-gold/50">12</div><div class="p-2 text-brand-dark bg-brand-gold/50">13</div><div class="p-2 text-brand-dark bg-brand-gold rounded-full">14</div>
+                    <div class="p-2 text-white">15</div><div class="p-2 text-white">16</div><div class="p-2 text-white">17</div><div class="p-2 text-white">18</div><div class="p-2 text-white">19</div><div class="p-2 text-white">20</div><div class="p-2 text-white">21</div>
+                </div>
+                <div class="flex justify-between items-center mt-4 pt-4 border-t border-white/5">
+                    <button class="text-sm text-gray-400">Clear dates</button>
+                </div>
+            </div>
+
+            <!-- Reviews -->
+            <div class="reveal">
+                <div class="flex items-center gap-4 mb-6">
+                    <h3 class="text-2xl font-heading font-semibold">Guest Reviews</h3>
+                    <div class="flex items-center gap-1 text-lg"><i class="ri-star-fill text-brand-gold"></i> 5.0 <span class="text-gray-400 text-sm ml-1">(24 reviews)</span></div>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="p-6 glass-card rounded-xl">
+                        <div class="flex items-center gap-4 mb-4">
+                            <img src="https://randomuser.me/api/portraits/women/44.jpg" class="w-12 h-12 rounded-full" alt="User">
+                            <div>
+                                <h4 class="font-medium">Sarah Jenkins</h4>
+                                <p class="text-xs text-gray-400">August 2025</p>
+                            </div>
+                        </div>
+                        <p class="text-gray-300 text-sm">"Absolutely breathtaking. The photos don't even do it justice. The staff was incredibly attentive but always respected our privacy. The chef's local dishes were the highlight of our trip. Will be returning!"</p>
+                    </div>
+                    <div class="p-6 glass-card rounded-xl">
+                        <div class="flex items-center gap-4 mb-4">
+                            <img src="https://randomuser.me/api/portraits/men/32.jpg" class="w-12 h-12 rounded-full" alt="User">
+                            <div>
+                                <h4 class="font-medium">Michael Chen</h4>
+                                <p class="text-xs text-gray-400">June 2025</p>
+                            </div>
+                        </div>
+                        <p class="text-gray-300 text-sm">"The perfect escape. The villa is secluded yet close enough to Jimbaran for when we wanted to explore. Watching the sunset from the infinity pool every evening was pure magic."</p>
+                    </div>
+                </div>
+                <button class="mt-6 border border-white/20 text-white hover:border-brand-gold hover:text-brand-gold px-6 py-2 rounded-lg transition-colors text-sm font-medium">Show all 24 reviews</button>
+            </div>
+        </div>
+
+        <!-- Right Side: Sticky Booking Panel -->
+        <div class="w-full lg:w-1/3">
+            <div class="glass-card p-6 rounded-2xl sticky top-28 border border-brand-gold/30 shadow-[0_0_40px_rgba(255,181,71,0.05)] reveal">
+                <div class="mb-6 flex justify-between items-end">
+                    <div>
+                        <span class="text-3xl font-bold font-heading text-brand-gold">$2,200</span>
+                        <span class="text-gray-400 text-sm"> / night</span>
+                    </div>
+                    <div class="text-sm border-b border-brand-gold text-brand-gold"><i class="ri-star-fill"></i> 5.0 (24)</div>
+                </div>
+
+                <div class="border border-white/20 rounded-xl overflow-hidden mb-6">
+                    <div class="flex border-b border-white/20">
+                        <div class="w-1/2 p-3 border-r border-white/20">
+                            <label class="block text-[10px] uppercase text-gray-400 font-bold mb-1">Check-in</label>
+                            <div class="text-sm">11/04/2026</div>
+                        </div>
+                        <div class="w-1/2 p-3">
+                            <label class="block text-[10px] uppercase text-gray-400 font-bold mb-1">Check-out</label>
+                            <div class="text-sm">14/04/2026</div>
+                        </div>
+                    </div>
+                    <div class="p-3">
+                        <label class="block text-[10px] uppercase text-gray-400 font-bold mb-1">Guests</label>
+                        <div class="flex justify-between items-center cursor-pointer">
+                            <div class="text-sm">4 Guests</div>
+                            <i class="ri-arrow-down-s-line text-gray-400"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <a href="booking.html" class="block w-full bg-brand-gold hover:bg-brand-goldHover text-brand-dark text-center font-bold text-lg py-4 rounded-xl transition-all shadow-[0_0_20px_rgba(255,181,71,0.3)] mb-4">
+                    Reserve Now
+                </a>
+                <p class="text-center text-xs text-gray-400 mb-6">You won't be charged yet</p>
+
+                <div class="space-y-3 text-sm text-gray-300 border-b border-white/10 pb-4 mb-4">
+                    <div class="flex justify-between">
+                        <span class="underline decoration-gray-500 underline-offset-4 cursor-pointer hover:text-white">$2,200 x 3 nights</span>
+                        <span>$6,600</span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span class="underline decoration-gray-500 underline-offset-4 cursor-pointer hover:text-white">Concierge Service</span>
+                        <span>Included</span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span class="underline decoration-gray-500 underline-offset-4 cursor-pointer hover:text-white">Aura Service Fee</span>
+                        <span>$290</span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span class="underline decoration-gray-500 underline-offset-4 cursor-pointer hover:text-white">Taxes</span>
+                        <span>$450</span>
+                    </div>
+                </div>
+
+                <div class="flex justify-between items-center text-lg font-bold">
+                    <span>Total</span>
+                    <span class="text-brand-gold">$7,340</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="js/main.js"></script>
+</body>
+</html>
